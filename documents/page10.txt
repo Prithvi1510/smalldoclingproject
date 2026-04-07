@@ -1,0 +1,9 @@
+ <doctag><page_header><loc_30><loc_12><loc_71><loc_17>Introduction</page_header>
+<section_header_level_1><loc_30><loc_56><loc_297><loc_68>Customised solutions for the wind industry</section_header_level_1>
+<text><loc_30><loc_71><loc_299><loc_97>Operate wind turbines more efficiently with our tailored solutions for maximum profitability</text>
+<text><loc_30><loc_135><loc_318><loc_189>Nowadays, the wind energy sector is faced with the challenge of meeting growing profitability requirements. Manufacturers of wind turbines are continuously seeking possibilities to reduce the LCOE (levelised cost of energy) Weidmüller meets this need with reliable components and customised solutions that reduce investment and operating costs. Condition monitoring and data-driven business models including Data Analytics have become essential for enhanced asset management. In these fields of automation and digitalisation, Weidmüller is able to provide tried-and-tested solutions to reduce downtimes and increase yield.</text>
+<picture><loc_30><loc_236><loc_299><loc_329><other></picture>
+<picture><loc_30><loc_346><loc_388><loc_439><other></picture>
+<page_footer><loc_15><loc_481><loc_80><loc_487>A.4 Weidmüller 3C</page_footer>
+<page_footer><loc_415><loc_481><loc_464><loc_487>CAF #E - Version 2015</page_footer>
+</doctag><end_of_utterance>

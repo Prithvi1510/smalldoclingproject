@@ -1,0 +1,20 @@
+ <doctag><picture><loc_35><loc_48><loc_64><loc_53><logo></picture>
+<picture><loc_35><loc_74><loc_100><loc_124><other></picture>
+<picture><loc_102><loc_74><loc_172><loc_124><other></picture>
+<picture><loc_174><loc_74><loc_230><loc_124><other></picture>
+<picture><loc_232><loc_74><loc_307><loc_124><other></picture>
+<picture><loc_309><loc_74><loc_360><loc_124><other></picture>
+<picture><loc_362><loc_74><loc_464><loc_124><other></picture>
+<picture><loc_363><loc_74><loc_464><loc_124><other></picture>
+<picture><loc_35><loc_144><loc_172><loc_275><other></picture>
+<picture><loc_174><loc_144><loc_316><loc_275><other></picture>
+<picture><loc_318><loc_144><loc_360><loc_275><other></picture>
+<picture><loc_362><loc_144><loc_464><loc_275><other></picture>
+<picture><loc_363><loc_144><loc_464><loc_275><other></picture>
+<picture><loc_35><loc_285><loc_172><loc_313><other></picture>
+<picture><loc_174><loc_285><loc_316><loc_313><other></picture>
+<picture><loc_318><loc_285><loc_360><loc_313><other></picture>
+<picture><loc_362><loc_285><loc_464><loc_313><other></picture>
+<page_footer><loc_35><loc_482><loc_87><loc_487>GAT HE - Vemian 2005</page_footer>
+<page_footer><loc_421><loc_482><loc_485><loc_487>Weidmuller 3€ A21</page_footer>
+</doctag><end_of_utterance>

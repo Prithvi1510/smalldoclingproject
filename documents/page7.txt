@@ -1,0 +1,5 @@
+ <doctag><section_header_level_1><loc_35><loc_57><loc_113><loc_70>Wind energy</section_header_level_1>
+<otsl><loc_35><loc_102><loc_465><loc_235><ched>Wind energy<ched>Inproduction<ched>A.2<nl><ecel><ched>BLADEcontrol" rotor blade monitoring<ched>A.6<nl><ecel><ched>BOLTcontrol both breakage detection<ched>A.12<nl><ecel><ched>TwirlCap" condition monitoring for blade bearings<ched>A.14<nl><ecel><ched>High performance components for wind turbines<ched>A.18<nl><ecel><ched>Customised solutions<ched>A.50<nl><ecel><ched>Success story: Lanthan Sate Sky<ched>A.52<nl><ecel><ched>Success story: Caribbean flair for BLADEcontrol"<ched>A.54<nl><ecel><ched>Success story: Albased anti-collision system for wind turbine risks<ched>A.58<nl><ecel><ched>Success story: Protection against major damage of offshore rotor blades<ched>A.60<nl></otsl>
+<page_footer><loc_35><loc_482><loc_87><loc_487>CAT FE - Verizon 2125</page_footer>
+<page_footer><loc_420><loc_482><loc_478><loc_487>Weidmuller 3X A.1</page_footer>
+</doctag><end_of_utterance>

@@ -1,0 +1,18 @@
+ <doctag><page_header><loc_358><loc_13><loc_462><loc_19>BLADEcontrol ® rotor blade monitoring</page_header>
+<section_header_level_1><loc_35><loc_57><loc_322><loc_68>Effectively reduce repair and replacement costs</section_header_level_1>
+<text><loc_35><loc_71><loc_308><loc_82>Early damage detection thanks to BLADEcontrol ®</text>
+<text><loc_35><loc_136><loc_288><loc_163>Although visual rotor blade inspection reveals any damage apparent from the outside, the time at which the damage occurred may have long since passed. The defect may have significantly worsened since then. With BLADEcontrol ® damage can already be detected at its initial stage.</text>
+<section_header_level_1><loc_35><loc_183><loc_165><loc_189>Detection of even minor changes</section_header_level_1>
+<text><loc_35><loc_197><loc_220><loc_231>BLADEcontrol ® measures changes in the natural vibration behaviour of the rotor blade. This allows the system to detect damage inside the rotor blade that is not visible from the outside. This type of detection works reliably under all weather conditions.</text>
+<section_header_level_1><loc_35><loc_244><loc_185><loc_250>Accurate measurement and evaluation</section_header_level_1>
+<text><loc_35><loc_258><loc_238><loc_311>Acceleration sensors in each rotor blade allow extremely accurate measurements - highly sensitive, multidimensional, and compactly housed in a single module. BLADEcontrol ® combines the data from the rotor blades in the hub and transmits it to the nacelle. An evaluation unit installed in the tower base analyses and documents the data on a continual basis. Damage is detected, classified in relation to its severity, and then forwarded on.</text>
+<section_header_level_1><loc_35><loc_325><loc_91><loc_331>Fast response</section_header_level_1>
+<text><loc_35><loc_339><loc_238><loc_378>BLADEcontrol ® reports critical blade conditions directly to the turbine control system to enable a timely shutdown. All detected damage is simultaneously transmitted to the Weidmuller Monitoring Centre, where experts evaluate the data and prepare specific action recommendations for operators.</text>
+<section_header_level_1><loc_35><loc_392><loc_120><loc_399>Simple status control</section_header_level_1>
+<text><loc_35><loc_406><loc_238><loc_459>BLADEcontrol ® WebVis is our online portal which enables you to check the status of your turbine at any time. The dashboard provides a quick overview of your entire turbine portfolio. The contents are logically grouped and various filter functions, such as direct switching to other turbines and time range selection, ensure an effective workflow. Detailed information is available for each turbine. If you have questions about the status, the contact button takes you directly to our monitoring experts.</text>
+<page_footer><loc_35><loc_481><loc_91><loc_486>CAT FE - Itera 2125</page_footer>
+<page_footer><loc_416><loc_481><loc_479><loc_486>Weidmuller 3X A9</page_footer>
+<text><loc_252><loc_183><loc_446><loc_223>The Weidmuller Monitoring Centre experts determine whether there is any further damage to the blade or main bearing, or even if there are dynamic imbalances, and immediately communicate the results to the customer. This allows our customers to optimize the planning of necessary repairs and eliminates high follow-up costs.</text>
+<picture><loc_252><loc_241><loc_462><loc_336><other></picture>
+<picture><loc_252><loc_346><loc_500><loc_460><other></picture>
+</doctag><end_of_utterance>

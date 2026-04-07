@@ -1,0 +1,3 @@
+ <doctag><page_footer><loc_19><loc_481><loc_81><loc_488>IV Weidmuller SC</page_footer>
+<page_footer><loc_414><loc_481><loc_465><loc_488>CAF #E - Version 2015</page_footer>
+</doctag><end_of_utterance>

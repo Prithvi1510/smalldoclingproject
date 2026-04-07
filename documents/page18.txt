@@ -1,0 +1,13 @@
+ <doctag><page_header><loc_27><loc_13><loc_137><loc_18>BOLTcontrol bolt breakage detection</page_header>
+<section_header_level_1><loc_31><loc_57><loc_361><loc_68>BOLTcontrol bolt breakage detection for wind turbines</section_header_level_1>
+<text><loc_31><loc_72><loc_357><loc_82>Monitor blade bearing bolts safely, permanently and easily</text>
+<text><loc_31><loc_136><loc_319><loc_176>BOLTcontrol is a monitoring system that detects broken bolts in wind turbines. The system prevents consequential damage by holding the broken bolts securely in place. The patented monitoring system detects when a rotor blade bolt breaks and falls against the detection plate. By continuously monitoring the bolts, BOLTcontrol minimizes downtimes, reduces repair costs and ensures the safe continued operation of the turbine.</text>
+<section_header_level_1><loc_31><loc_202><loc_102><loc_208>Your advantages:</section_header_level_1>
+<unordered_list><list_item><loc_31><loc_210><loc_212><loc_222>· Fulits the requirements for blade bolt monitoring from the lifetime extension certificate, so that a bolt replacement or regular inspection is no longer necessary</list_item>
+<list_item><loc_31><loc_224><loc_217><loc_236>· Easy integration into the wind turbine, mechanically, electrically and in terms of software</list_item>
+<list_item><loc_31><loc_244><loc_188><loc_256>· Customised adaptation: the system can be adapted to different turbine types</list_item>
+</unordered_list>
+<picture><loc_31><loc_278><loc_481><loc_460><other></picture>
+<page_footer><loc_13><loc_482><loc_81><loc_487>A.12 Weidmuller SC</page_footer>
+<page_footer><loc_415><loc_482><loc_464><loc_487>CAF #E - Version 2025</page_footer>
+</doctag><end_of_utterance>

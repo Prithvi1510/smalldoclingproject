@@ -1,0 +1,32 @@
+ <doctag><picture><loc_47><loc_154><loc_100><loc_196><other></picture>
+<picture><loc_47><loc_214><loc_100><loc_256><other></picture>
+<picture><loc_47><loc_274><loc_100><loc_316><other></picture>
+<picture><loc_47><loc_335><loc_100><loc_377><other></picture>
+<picture><loc_47><loc_396><loc_100><loc_438><other></picture>
+<page_footer><loc_35><loc_481><loc_87><loc_486>CAT PE - Iterações 2125</page_footer>
+<page_footer><loc_418><loc_481><loc_483><loc_486>Weedmuller 3X</page_footer>
+<page_footer><loc_472><loc_481><loc_483><loc_486>A.113</page_footer>
+<page_header><loc_326><loc_13><loc_463><loc_19>High performance components for wind turbines</page_header>
+<picture><loc_471><loc_64><loc_490><loc_133><other></picture>
+<picture><loc_471><loc_134><loc_490><loc_146><other></picture>
+<picture><loc_471><loc_147><loc_490><loc_159><other></picture>
+<picture><loc_471><loc_160><loc_490><loc_172><other></picture>
+<picture><loc_471><loc_173><loc_490><loc_185><other></picture>
+<picture><loc_471><loc_186><loc_490><loc_198><other></picture>
+<picture><loc_471><loc_200><loc_490><loc_212><other></picture>
+<picture><loc_471><loc_213><loc_490><loc_225><other></picture>
+<picture><loc_471><loc_226><loc_490><loc_238><other></picture>
+<picture><loc_471><loc_239><loc_490><loc_251><other></picture>
+<picture><loc_471><loc_252><loc_490><loc_264><other></picture>
+<picture><loc_471><loc_265><loc_490><loc_277><other></picture>
+<picture><loc_471><loc_278><loc_490><loc_289><other></picture>
+<picture><loc_471><loc_290><loc_490><loc_302><other></picture>
+<picture><loc_471><loc_303><loc_490><loc_315><other></picture>
+<picture><loc_471><loc_316><loc_490><loc_328><other></picture>
+<picture><loc_471><loc_329><loc_490><loc_341><other></picture>
+<picture><loc_471><loc_342><loc_490><loc_354><other></picture>
+<picture><loc_471><loc_355><loc_490><loc_367><other></picture>
+<picture><loc_471><loc_368><loc_490><loc_379><other></picture>
+<picture><loc_471><loc_380><loc_490><loc_392><other></picture>
+<picture><loc_471><loc_393><loc_490><loc_405><other></picture>
+</doctag><end_of_utterance>

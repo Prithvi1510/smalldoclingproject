@@ -1,0 +1,7 @@
+ <doctag><picture><loc_33><loc_133><loc_242><loc_224><other></picture>
+<picture><loc_33><loc_235><loc_242><loc_332><other></picture>
+<picture><loc_33><loc_345><loc_242><loc_438><other></picture>
+<page_footer><loc_33><loc_481><loc_85><loc_486>CAT PE - Iteraon 2125</page_footer>
+<page_footer><loc_417><loc_481><loc_478><loc_486>Weidmuller 3X A5</page_footer>
+<picture><loc_471><loc_481><loc_482><loc_486></picture>
+</doctag><end_of_utterance>

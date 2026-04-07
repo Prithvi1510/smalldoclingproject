@@ -1,0 +1,7 @@
+ <doctag><picture><loc_38><loc_72><loc_151><loc_125><other></picture>
+<picture><loc_38><loc_143><loc_173><loc_275><other></picture>
+<picture><loc_467><loc_72><loc_499><loc_138><other></picture>
+<picture><loc_38><loc_279><loc_173><loc_302><other></picture>
+<page_footer><loc_35><loc_482><loc_87><loc_487>CAT FE - Verizon 2125</page_footer>
+<page_footer><loc_420><loc_482><loc_485><loc_487>Weedmuller 3X A.17</page_footer>
+</doctag><end_of_utterance>

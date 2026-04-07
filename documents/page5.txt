@@ -1,0 +1,18 @@
+ <doctag><page_header><loc_429><loc_13><loc_464><loc_18>Introduction</page_header>
+<section_header_level_1><loc_36><loc_140><loc_245><loc_150>Power transmission and energy storage</section_header_level_1>
+<section_header_level_1><loc_36><loc_162><loc_156><loc_169>Energy storage systems</section_header_level_1>
+<text><loc_36><loc_172><loc_304><loc_208>Solutions and products for battery energy storage systems (BESS) The storage of renewable energy contributes significantly to the optimal use of this future-oriented energy source. With our industrial connectivity and digitalisation solutions, we offer an extensive range of solutions for energy storage systems. Be it for battery management, power back-up, connectivity or Ethernet communication.</text>
+<section_header_level_1><loc_36><loc_223><loc_85><loc_230>Hydrogen</section_header_level_1>
+<text><loc_36><loc_231><loc_280><loc_270>Sustainable transformation of energy and industrial processes Weidmüller offers customerspecific solutions for the digitalisation and monitoring of your hydrogen plant, from electrolysers to fuel cells and hydrogen refueling stations. Raly on precise stack monitoring, safe automation and certified connectivity to make your processes more efficient and secure.</text>
+<text><loc_36><loc_271><loc_280><loc_297>With our products and extensive experience, we actively support the process industry in developing and building sustainable solutions for hydrogen production. We place a special focus on modularisation to ensure a fast and successful ramp-up of the hydrogen industry.</text>
+<section_header_level_1><loc_36><loc_310><loc_108><loc_317>DC Microgrids</section_header_level_1>
+<text><loc_36><loc_318><loc_299><loc_359>The use of direct current technology in industrial plants makes an important contribution to the energy transition and will become the new standard in the years to come. This is because a DC-based microgrid achieves not only a much higher level of energy efficiency, but also greater grid quality and security of supply. As a pioneer in the research and development of DC technology, we already offer an extensive range of DC Ready solutions and components.</text>
+<section_header_level_1><loc_36><loc_388><loc_208><loc_399>Software for energy applications</section_header_level_1>
+<section_header_level_1><loc_36><loc_411><loc_141><loc_418>Energy management</section_header_level_1>
+<text><loc_36><loc_419><loc_373><loc_459>With the flexible software solutions from Weidmüller GTI Software, you can keep an eye on energy consumption and production processes at all times. Complex processes are easily visualised, energy consumption is transparently monitored and production processes are efficiently managed - ideal for production environments with numerous sensors and actuators. Whether resource and energy management, lloiT software or HMI/SCADA: our software solutions can be easily integrated into existing systems and flexibly combined - for well-founded decisions and stable processes.</text>
+<page_footer><loc_36><loc_481><loc_89><loc_486>CAT FE - Itera 2125</page_footer>
+<picture><loc_338><loc_162><loc_388><loc_202><logo></picture>
+<picture><loc_338><loc_225><loc_388><loc_265><logo></picture>
+<picture><loc_338><loc_312><loc_388><loc_352><logo></picture>
+<picture><loc_402><loc_362><loc_480><loc_372><logo></picture>
+</doctag><end_of_utterance>

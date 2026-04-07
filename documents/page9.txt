@@ -1,0 +1,2 @@
+ <doctag><picture><loc_30><loc_0><loc_482><loc_499><other></picture>
+</doctag><end_of_utterance>

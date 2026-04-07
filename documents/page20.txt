@@ -1,0 +1,19 @@
+ <doctag><page_header><loc_25><loc_12><loc_174><loc_18>Twincap ® condition monitoring for blade bearings</page_header>
+<section_header_level_1><loc_30><loc_56><loc_231><loc_69>Early detection of damaged nuts</section_header_level_1>
+<text><loc_30><loc_71><loc_327><loc_82>TwinCap ® - Sensors for reliable condition monitoring</text>
+<text><loc_30><loc_136><loc_320><loc_155>During the lifetime of a wind turbine, the bolts are exposed to dynamic forces that can lead to cracks, damages and fractures. For a safe and reliable operation of the wind turbine, every single bolt must be functional and undamaged.</text>
+<text><loc_30><loc_163><loc_320><loc_203>The condition monitoring system for blade bearings was developed to detect bursting of the nuts. In affected wind turbines, a broken bolt nut is an indicator of a crack in the outer ring of the blade bearing. Without condition monitoring, cracks continue to propagate uncontaminated, which can ultimately lead to a blade loss. The TwinCap ® system can be retrofitted to any type of turbine on highrisk turbines to reduce maintenance costs, avoid downtime and prevent a blade loss.</text>
+<text><loc_30><loc_210><loc_320><loc_251>The TwinCap ® system consists of a specific number of sensors and a corresponding evaluation unit, which is integrated into the pitch system of the wind turbine. The evaluation unit ensures the safe shutdown of the wind turbine in the event of a blade bearing crack. By making minor customizations to the interfaces and the control of the evaluation unit, it is possible to create a customerspecific solution for other turbine types or applications.</text>
+<section_header_level_1><loc_35><loc_278><loc_93><loc_285>Specifications:</section_header_level_1>
+<unordered_list><list_item><loc_35><loc_285><loc_289><loc_291>· Detects a crack in bolt nuts of 2 mm at the outer edge of a M30 bolt nut</list_item>
+<list_item><loc_35><loc_291><loc_174><loc_297>· Protection class IP68 / offshore robust</list_item>
+<list_item><loc_35><loc_298><loc_172><loc_304>· Integrated LED to indicate a nut break</list_item>
+<list_item><loc_35><loc_304><loc_112><loc_310>· Gold plated contacts</list_item>
+<list_item><loc_35><loc_311><loc_147><loc_317>· Shock and vibration resistance</list_item>
+<list_item><loc_35><loc_318><loc_137><loc_324>· Expected lifetime >30 years</list_item>
+<list_item><loc_35><loc_325><loc_147><loc_331>· Temperature range -40...70 °C</list_item>
+<list_item><loc_35><loc_331><loc_135><loc_338>· Mounting via magnetic feet</list_item>
+</unordered_list>
+<page_footer><loc_14><loc_481><loc_81><loc_487>A.14 Weidmüller ®</page_footer>
+<page_footer><loc_415><loc_481><loc_465><loc_487>CAF #E - Version 2015</page_footer>
+</doctag><end_of_utterance>

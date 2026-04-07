@@ -1,0 +1,9 @@
+ <doctag><picture><loc_75><loc_110><loc_434><loc_324><other></picture>
+<text><loc_35><loc_363><loc_145><loc_379>Detection plates for measuring and holding back broken bolts on the retor blade bearing</text>
+<picture><loc_35><loc_390><loc_142><loc_458><other></picture>
+<page_footer><loc_35><loc_481><loc_85><loc_486>CAT PE - Iteraon 2125</page_footer>
+<page_footer><loc_418><loc_481><loc_475><loc_486>Weidmuller 3X A.13</page_footer>
+<picture><loc_158><loc_390><loc_253><loc_458><other></picture>
+<picture><loc_270><loc_390><loc_361><loc_458><other></picture>
+<picture><loc_380><loc_390><loc_461><loc_458><other></picture>
+</doctag><end_of_utterance>

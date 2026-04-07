@@ -1,0 +1,31 @@
+ <doctag><text><loc_32><loc_13><loc_174><loc_19>TwinCap ® condition monitoring for blade bearings</text>
+<text><loc_36><loc_47><loc_62><loc_53>TwinCap ®</text>
+<text><loc_180><loc_47><loc_240><loc_53>FRS TWC M30 SC 10</text>
+<text><loc_326><loc_47><loc_388><loc_53>FRS TWC M30 MC 25</text>
+<picture><loc_176><loc_62><loc_464><loc_132><other></picture>
+<section_header_level_1><loc_36><loc_137><loc_78><loc_144>Technical data</section_header_level_1>
+<text><loc_36><loc_145><loc_85><loc_150>Sensa spec installation</text>
+<text><loc_36><loc_151><loc_85><loc_156>Flowing rail material</text>
+<text><loc_36><loc_157><loc_75><loc_162>Contact surfaces</text>
+<text><loc_36><loc_163><loc_71><loc_168>Protection degreas</text>
+<text><loc_36><loc_169><loc_75><loc_174>Resistance against</text>
+<text><loc_36><loc_175><loc_75><loc_180>Stack substance</text>
+<text><loc_36><loc_181><loc_75><loc_186>Maturin resistance</text>
+<text><loc_36><loc_187><loc_85><loc_192>Type of contact</text>
+<text><loc_36><loc_193><loc_75><loc_198>Type of mounting</text>
+<text><loc_36><loc_199><loc_75><loc_204>Exposed/other</text>
+<text><loc_36><loc_205><loc_75><loc_210>Electrical data</text>
+<text><loc_36><loc_211><loc_85><loc_216>Sensu supply voltage</text>
+<text><loc_36><loc_217><loc_85><loc_222>Environmental ratings</text>
+<text><loc_36><loc_223><loc_85><loc_228>Expoating to temperature</text>
+<text><loc_36><loc_229><loc_75><loc_234>Storage temperature</text>
+<text><loc_36><loc_235><loc_75><loc_240>Temperature change</text>
+<text><loc_36><loc_241><loc_54><loc_246>Run dry</text>
+<text><loc_36><loc_247><loc_54><loc_252>Apparatus</text>
+<text><loc_36><loc_253><loc_54><loc_258>Standards</text>
+<text><loc_36><loc_260><loc_66><loc_264>Certification</text>
+<text><loc_36><loc_274><loc_75><loc_280>Ordering data</text>
+<text><loc_36><loc_291><loc_48><loc_296>Mits</text>
+<page_footer><loc_13><loc_481><loc_81><loc_487>A.16 Weidmüller ® 3C</page_footer>
+<page_footer><loc_413><loc_481><loc_464><loc_487>CAF #E - Version 2015</page_footer>
+</doctag><end_of_utterance>

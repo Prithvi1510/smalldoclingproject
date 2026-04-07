@@ -1,0 +1,10 @@
+ <doctag><section_header_level_1><loc_35><loc_54><loc_272><loc_89>Pioneering Energy Solutions Solutions for renewable energies</section_header_level_1>
+<text><loc_35><loc_215><loc_80><loc_222>Version 2025</text>
+<picture><loc_30><loc_272><loc_68><loc_300><logo></picture>
+<picture><loc_30><loc_303><loc_68><loc_331><logo></picture>
+<picture><loc_30><loc_334><loc_68><loc_362><logo></picture>
+<picture><loc_30><loc_365><loc_68><loc_393><logo></picture>
+<picture><loc_30><loc_408><loc_68><loc_436><logo></picture>
+<picture><loc_30><loc_440><loc_68><loc_468><logo></picture>
+<picture><loc_322><loc_447><loc_481><loc_477><logo></picture>
+</doctag><end_of_utterance>

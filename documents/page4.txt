@@ -1,0 +1,15 @@
+ <doctag><page_header><loc_35><loc_13><loc_71><loc_18>Introduction</page_header>
+<section_header_level_1><loc_35><loc_57><loc_203><loc_69>Pioneering energy solutions</section_header_level_1>
+<text><loc_35><loc_71><loc_271><loc_81>Efficient solutions for the energy transition</text>
+<text><loc_35><loc_136><loc_305><loc_175>Smart Industrial Connectivity: Electrification, automation, digitalisation, electrical connectivity and renewable energies - markets in which Weidmüller is at home. Throughout its 175-year history, Weidmüller has been a pioneer in innovative products, supporting and promoting technological and social change. Sustainability is taking on an increasingly relevant role in this context. We</text>
+<text><loc_35><loc_273><loc_305><loc_282>Power generation</text>
+<section_header_level_1><loc_35><loc_322><loc_130><loc_332>Wind energy</section_header_level_1>
+<text><loc_35><loc_353><loc_305><loc_372>With many years of industry experience, Weidmüller is the expert for condition monitoring, digitalisation, lighting and connectivity for the wind industry.</text>
+<text><loc_35><loc_372><loc_305><loc_392>In addition to control cabinet components, we own solutions for condition monitoring of rotor blades and screw connections, complete LED systems for the tower, nacelle and hub, as well as customised housing solutions.</text>
+<section_header_level_1><loc_35><loc_411><loc_104><loc_418>Photovoltaics</section_header_level_1>
+<text><loc_35><loc_419><loc_305><loc_453>Efficient installation and operation of photovoltaic systems Weidmüller offers a wide range of combiner boxes, monitoring solutions and components for ground-mounted photovoltaic systems and rooftop systems to meet your individual requirements: Benefit from our many years of experience in the photovoltaic industry, the know-how of our experts and our global network.</text>
+<page_footer><loc_25><loc_481><loc_81><loc_486>Weidmüller 32</page_footer>
+<picture><loc_333><loc_345><loc_392><loc_385><logo></picture>
+<picture><loc_333><loc_412><loc_392><loc_453><logo></picture>
+<page_footer><loc_415><loc_481><loc_464><loc_486>CAF 8E - Version 2025</page_footer>
+</doctag><end_of_utterance>

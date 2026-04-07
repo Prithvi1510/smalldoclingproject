@@ -1,0 +1,15 @@
+ <doctag><text><loc_31><loc_13><loc_170><loc_19>High performance components for wind turbines</text>
+<section_header_level_1><loc_30><loc_57><loc_187><loc_69>IP 68 circular connectors</section_header_level_1>
+<text><loc_30><loc_72><loc_277><loc_83>Screwable and clickable circular connectors</text>
+<text><loc_30><loc_134><loc_234><loc_149>Our robust IP 68 round connectors enable quick and easy connection of cables and your application of choice.</text>
+<unordered_list><list_item><loc_39><loc_163><loc_119><loc_169>· IP 68 protection class</list_item>
+<list_item><loc_39><loc_170><loc_196><loc_176>· Screwable and clickable connection possible</list_item>
+<list_item><loc_39><loc_177><loc_98><loc_183>· 2, 3, 4 or 5 poles</list_item>
+<list_item><loc_39><loc_184><loc_216><loc_198>· Cable connectors, panel connectors, h - distributor, protective caps and mounting tool available</list_item>
+<list_item><loc_39><loc_199><loc_230><loc_205>· Smart and compact design to reduce installation times</list_item>
+<list_item><loc_39><loc_206><loc_103><loc_212>· Integrated coding</list_item>
+</unordered_list>
+<picture><loc_0><loc_271><loc_467><loc_459><other></picture>
+<page_footer><loc_14><loc_481><loc_81><loc_487>A.18 Weidmöller 3C</page_footer>
+<page_footer><loc_416><loc_481><loc_465><loc_487>CAF #E - Version 2025</page_footer>
+</doctag><end_of_utterance>

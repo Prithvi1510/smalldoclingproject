@@ -1,0 +1,296 @@
+ <doctag><text><loc_34><loc_13><loc_170><loc_19>High performance components for wind turbines</text>
+<text><loc_34><loc_45><loc_170><loc_58>Rounded connectors IP58 - connection technology for every use</text>
+<text><loc_176><loc_45><loc_222><loc_58>RC/FM P2 SP</text>
+<text><loc_326><loc_45><loc_382><loc_58>RC/FM P2 M20 SP</text>
+<picture><loc_176><loc_75><loc_323><loc_123><other></picture>
+<section_header_level_1><loc_34><loc_137><loc_76><loc_144>Technical data</section_header_level_1>
+<text><loc_34><loc_150><loc_100><loc_155>Cable diameter, mirror-radius</text>
+<text><loc_34><loc_156><loc_48><loc_161>Coding</text>
+<text><loc_34><loc_162><loc_100><loc_167>Conductor cross-section, rim-radius</text>
+<text><loc_34><loc_168><loc_70><loc_173>Contact material</text>
+<text><loc_34><loc_174><loc_66><loc_179>Contact surfaces</text>
+<text><loc_34><loc_180><loc_79><loc_185>Min diameter</text>
+<text><loc_34><loc_186><loc_70><loc_191>Protection degre</text>
+<text><loc_34><loc_192><loc_66><loc_197>Rated current</text>
+<text><loc_34><loc_198><loc_91><loc_203>Rated input and output voltage</text>
+<text><loc_34><loc_204><loc_66><loc_209>Rated input</text>
+<text><loc_34><loc_210><loc_70><loc_215>2-vald connections</text>
+<text><loc_34><loc_216><loc_66><loc_221>Stripping length</text>
+<text><loc_34><loc_222><loc_66><loc_227>Cewarad data</text>
+<text><loc_34><loc_228><loc_84><loc_233>Rouasing material</text>
+<text><loc_34><loc_234><loc_70><loc_239>Number of pulses</text>
+<text><loc_34><loc_240><loc_79><loc_245>Revert pressure protection</text>
+<text><loc_34><loc_246><loc_66><loc_251>Type of connection</text>
+<text><loc_34><loc_252><loc_66><loc_257>Appearance</text>
+<text><loc_34><loc_258><loc_66><loc_263>Appearance</text>
+<text><loc_34><loc_264><loc_84><loc_269>UL $4 fan mobility rating</text>
+<text><loc_34><loc_270><loc_48><loc_275>Meis</text>
+<section_header_level_1><loc_34><loc_278><loc_74><loc_285>Ordering data</section_header_level_1>
+<text><loc_34><loc_290><loc_50><loc_295>Furna</text>
+<text><loc_34><loc_296><loc_48><loc_301>Pn</text>
+<text><loc_34><loc_303><loc_48><loc_308>Meis</text>
+<text><loc_34><loc_481><loc_81><loc_487>Weidmöller 3C</text>
+<text><loc_176><loc_13><loc_180><loc_19>A</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2 SP</text>
+<text><loc_176><loc_13><loc_180><loc_19>RC</text>
+<text><loc_186><loc_13><loc_215><loc_19>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_13><loc_180><loc_19>RC</text>
+<text><loc_186><loc_13><loc_215><loc_19>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_13><loc_180><loc_19>RC</text>
+<text><loc_186><loc_13><loc_215><loc_19>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_13><loc_180><loc_19>RC</text>
+<text><loc_186><loc_13><loc_215><loc_19>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_186><loc_45><loc_215><loc_50>/FM P2</text>
+<text><loc_176><loc_45><loc_180><loc_50>RC</text>
+<text><loc_176><loc_45><loc_180><loc_50>/FM P2</text>
+<text><loc_176><loc_50><loc_180><loc_50>RC</text>
+<text><loc_176><loc_45><loc_180><loc_50>/FM P2</text>
+<text><loc_176><loc_50><loc_180><loc_50>RC</text>
+<text><loc_176><loc_45><loc_180><loc_50>/FM P2</text>
+<text><loc_176><loc_50><loc_180><loc_50>RC</text>
+<text><loc_176><loc_45><loc_180><loc_50>/FM P2</text>
+<text><loc_176><loc_50><loc_180><loc_50>RC</text>
+<text><loc_176><loc_45><loc_180><loc_50>/FM P2</text>
+<text><loc_176><loc_50><loc_180><loc_50>RC</text>

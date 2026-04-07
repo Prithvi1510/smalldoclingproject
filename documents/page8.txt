@@ -1,0 +1,35 @@
+ <doctag><page_header><loc_30><loc_13><loc_70><loc_18>Introduction</page_header>
+<section_header_level_1><loc_30><loc_57><loc_272><loc_69>Elevate your wind turbine performance</section_header_level_1>
+<text><loc_30><loc_72><loc_286><loc_83>Connectivity, Lighting & Monitoring Solutions</text>
+<picture><loc_1><loc_108><loc_20><loc_123><other></picture>
+<picture><loc_10><loc_126><loc_20><loc_141><other></picture>
+<picture><loc_10><loc_144><loc_20><loc_159><other></picture>
+<picture><loc_10><loc_162><loc_20><loc_177><other></picture>
+<picture><loc_10><loc_189><loc_20><loc_204><other></picture>
+<picture><loc_10><loc_207><loc_20><loc_222><other></picture>
+<picture><loc_10><loc_225><loc_20><loc_240><other></picture>
+<picture><loc_10><loc_243><loc_20><loc_258><other></picture>
+<picture><loc_10><loc_261><loc_20><loc_276><other></picture>
+<picture><loc_10><loc_279><loc_20><loc_294><other></picture>
+<picture><loc_10><loc_306><loc_20><loc_321><other></picture>
+<picture><loc_10><loc_324><loc_20><loc_339><other></picture>
+<picture><loc_10><loc_342><loc_20><loc_357><other></picture>
+<picture><loc_10><loc_360><loc_20><loc_375><other></picture>
+<picture><loc_10><loc_378><loc_20><loc_393><other></picture>
+<picture><loc_10><loc_396><loc_20><loc_411><other></picture>
+<picture><loc_10><loc_434><loc_20><loc_449><other></picture>
+<picture><loc_10><loc_452><loc_20><loc_466><other></picture>
+<picture><loc_29><loc_434><loc_50><loc_449><logo></picture>
+<picture><loc_29><loc_452><loc_50><loc_466><logo></picture>
+<page_footer><loc_15><loc_482><loc_81><loc_487>A2 Weidmuller SC</page_footer>
+<page_footer><loc_416><loc_482><loc_465><loc_487>CAF #E - Version 2015</page_footer>
+<text><loc_181><loc_202><loc_250><loc_216>2 BOLTcontrol bolt breakage detection</text>
+<text><loc_329><loc_202><loc_456><loc_216>3 TwinCap* condition monitoring for blade bearings</text>
+<picture><loc_181><loc_225><loc_319><loc_297><other></picture>
+<text><loc_181><loc_310><loc_240><loc_323>5 Customised solutions</text>
+<picture><loc_181><loc_334><loc_319><loc_405><other></picture>
+<text><loc_83><loc_440><loc_192><loc_458>For further information, technical specifications or additional services, please visit our website: www.weidmuller.com/wind</text>
+<text><loc_20><loc_482><loc_24><loc_487>A</text>
+<text><loc_30><loc_482><loc_39><loc_487>2</text>
+<text><loc_49><loc_482><loc_83><loc_487>Weidmuller SC</text>
+</doctag><end_of_utterance>
